@@ -14,7 +14,7 @@ class MainActivity : ComponentActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
 
-        val apiKey = "9753b4ec0ec5a3b9ba5e9b7a246548bd"
+        val apiKey = "YOUR_API_KEY"
 
         setContent {
             WeatherAppTheme {
